@@ -11,4 +11,4 @@ is a list of earlier states you can go back to (Vault's Settings page has a "Res
 
 One JSON object per line. Prices and card data aren't here: Vault downloads those itself.
 
-Right now: 2307 cards in 1914 collection entries, 529 orders from 32 order files.
+Right now: 2308 cards in 1915 collection entries, 529 orders from 32 order files.
