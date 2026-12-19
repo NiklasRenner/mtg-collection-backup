@@ -1,4 +1,4 @@
-{"deck":1,"board":"commander","scryfallId":"1bf8b008-3a7c-4b6d-8c18-263a576f0d64","finish":"nonfoil","quantity":1}
+{"deck":1,"board":"commander","scryfallId":"c6d813e9-560a-4d89-b576-db88dbdb8da7","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"main","scryfallId":"0655bae1-d33b-4bac-856a-ca4518f192e8","finish":"foil","quantity":1}
 {"deck":1,"board":"main","scryfallId":"078933b3-6d82-45f2-94e8-addf54cf1704","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"main","scryfallId":"09af769d-a051-40d4-b203-7ec818c367ca","finish":"nonfoil","quantity":2}
@@ -37,7 +37,6 @@
 {"deck":1,"board":"main","scryfallId":"7a292b47-95b2-4e10-a31f-a619ed046b8e","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"main","scryfallId":"7a30b502-569b-49fc-9a9e-96fdeaab6ad6","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"main","scryfallId":"7dbd1d94-9ae2-46dc-9ece-26e72a323fd1","finish":"nonfoil","quantity":1}
-{"deck":1,"board":"main","scryfallId":"7fc97d16-c54c-4a2b-9691-39e8a41c7777","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"main","scryfallId":"82c28b20-ee3c-4a0b-af5b-bc2730087e82","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"main","scryfallId":"8536e502-30c1-4107-aaec-1690cfa78ce8","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"main","scryfallId":"859d2ff4-8b8c-410b-8636-7e6a539fd291","finish":"nonfoil","quantity":1}
@@ -106,6 +105,7 @@
 {"deck":1,"board":"maybe","scryfallId":"7357386d-7ede-449f-bd30-b19a08921d86","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"maybe","scryfallId":"7aa3f166-c5d1-40f0-9b23-352424b8e13a","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"maybe","scryfallId":"7c024bae-5631-4e20-ac69-df392ac9e109","finish":"nonfoil","quantity":1}
+{"deck":1,"board":"maybe","scryfallId":"7fc97d16-c54c-4a2b-9691-39e8a41c7777","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"maybe","scryfallId":"8cfd5a0f-8859-4272-a08f-13b788422f4c","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"maybe","scryfallId":"8e3e2248-a9cf-4d8e-bfb9-04b6fc067387","finish":"nonfoil","quantity":1}
 {"deck":1,"board":"maybe","scryfallId":"93dd512f-9f77-4f54-9081-f14ae0aa8c7a","finish":"foil","quantity":1}
