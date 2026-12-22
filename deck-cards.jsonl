@@ -51,6 +51,7 @@
 {"deck":2,"board":"main","scryfallId":"5ff05a43-b5fe-4fc5-aeb3-ddd9b49dc8a6","finish":"nonfoil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"6171e136-1167-4329-acb2-6853d3a814e5","finish":"nonfoil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"65005522-555e-4479-939c-be16e0262f6f","finish":"nonfoil","quantity":1}
+{"deck":2,"board":"main","scryfallId":"68abc75f-596f-4169-96fc-ada941ef47ed","finish":"nonfoil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"6ddc2852-11c4-40da-b26f-6f236349f608","finish":"nonfoil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"7037f57a-ca89-41bd-bf7f-2f54593c0f48","finish":"nonfoil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"70efc6f3-2fdc-4629-84b9-f3707b799460","finish":"foil","quantity":1}
@@ -77,7 +78,6 @@
 {"deck":2,"board":"main","scryfallId":"b19d533b-0081-4744-8fc8-5e864ddb39ba","finish":"nonfoil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"b8d6378f-21d9-43e4-80ee-d383bf31f8fc","finish":"foil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"ba874c0c-f66f-4edc-9859-40273487aef0","finish":"nonfoil","quantity":1}
-{"deck":2,"board":"main","scryfallId":"bf1e1b54-2f97-4d33-807a-99ca38f21777","finish":"nonfoil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"c201946b-0746-4f8b-bd7b-84dc0fa60395","finish":"nonfoil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"c22ba565-da08-4957-93bb-8d266fe0b0d8","finish":"nonfoil","quantity":1}
 {"deck":2,"board":"main","scryfallId":"c2bc648d-def5-4442-9cfe-0f93fee631f4","finish":"nonfoil","quantity":1}
@@ -146,6 +146,7 @@
 {"deck":3,"board":"main","scryfallId":"8bafeaa8-5e77-4303-b30a-23fd137b7c35","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"8f6fdd97-a896-4110-b48f-a6c49394f854","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"920c8d13-45e5-4ead-8617-0b3939bb9123","finish":"nonfoil","quantity":1}
+{"deck":3,"board":"main","scryfallId":"96ccfecd-0dab-426a-8897-86c73934d21d","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"98ad5f0c-8775-4e89-8e92-84a6ade93e35","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"9db3ba6d-eb7f-4f5b-9a3b-c6239c3baa42","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"9e1a9e38-6ffc-490f-b0be-23ba4e8204c6","finish":"nonfoil","quantity":1}
@@ -173,7 +174,6 @@
 {"deck":3,"board":"main","scryfallId":"ce5dd2c1-b6e0-4914-b5c9-7dd451c29e22","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"d1374839-bdef-4e55-a7bc-906340439605","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"d21ef9e6-e2dd-4e0a-a36c-e07034ac4ba3","finish":"nonfoil","quantity":1}
-{"deck":3,"board":"main","scryfallId":"d4800a7d-c229-4ced-97ff-0e58645d58d6","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"d53a775d-5898-41a8-b404-9b7d4721c6ba","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"d72ab698-de67-4ca8-8e42-b05346bf52fa","finish":"nonfoil","quantity":1}
 {"deck":3,"board":"main","scryfallId":"dc8eb325-75c9-4331-830d-3f7d62d77290","finish":"foil","quantity":1}
